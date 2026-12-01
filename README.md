@@ -46,6 +46,7 @@ Whether you're preparing for an examination, revisiting a difficult chapter, or 
 3. **Practise:** Work through an interactive quiz.
 4. **Review:** Check your answers and feedback.
 5. **Improve:** Use the results to guide your next revision session.
+6. **[Video:](https://1drv.ms/v/c/e809aa799459cf56/IQCV_An_XLaTTq8Dnnw8g-3MAU09cY2LfPF2RFa1JecN6p4?e=pMzWPO)**
 
 ## 💻 Download RISE
 
