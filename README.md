@@ -1,133 +1,90 @@
-# 🚀 RISE
-### Revision Intelligence for Student Excellence
+# 🚀 RISE – Revision Intelligence for Student Excellence
 
 <p align="center">
-  **Learn. Practise. Improve. Rise.**
+  <strong>Learn Smarter. Revise Better. Rise Higher.</strong>
 </p>
 
 <p align="center">
-  An AI-powered revision application designed to make learning more focused, interactive and meaningful.
+  An AI-powered revision application designed to make learning more focused, interactive, and effective.
 </p>
 
 <p align="center">
-  <a href="https://github.com/vaibav373/RISE/releases/latest">
-    <img src="https://img.shields.io/github/v/release/vaibav373/RISE?style=for-the-badge&color=blue&label=LATEST%20RELEASE" alt="Latest Release">
+  <a href="https://github.com/Vaibav373/RISE/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Vaibav373/RISE?display_name=tag&style=for-the-badge&color=blue" alt="Latest Release">
   </a>
-  <a href="https://github.com/vaibav373/RISE/releases">
-    <img src="https://img.shields.io/github/downloads/vaibav373/RISE/total?style=for-the-badge&color=success&label=DOWNLOADS" alt="Downloads">
+  <a href="https://github.com/Vaibav373/RISE/releases">
+    <img src="https://img.shields.io/github/downloads/Vaibav373/RISE/total?style=for-the-badge&color=green" alt="Total Downloads">
   </a>
-  <a href="https://github.com/vaibav373/RISE/stargazers">
-    <img src="https://img.shields.io/github/stars/vaibav373/RISE?style=for-the-badge&color=yellow" alt="Stars">
+  <a href="https://github.com/Vaibav373/RISE">
+    <img src="https://img.shields.io/github/stars/Vaibav373/RISE?style=for-the-badge" alt="GitHub Stars">
   </a>
 </p>
 
 ---
 
-## 🌟 Welcome to RISE
+## 🌟 About RISE
 
-Studying isn't just about spending more time with textbooks. It's about understanding what you know, discovering what needs improvement and knowing what to practise next.
+**RISE (Revision Intelligence for Student Excellence)** is an educational revision application developed to help students make their revision sessions more productive.
 
-**RISE (Revision Intelligence for Student Excellence)** is an educational revision application built to make this journey smarter.
+RISE brings together AI-powered learning assistance, focused practice, interactive quizzes, and revision support in one application.
 
-RISE brings focused quiz-based practice and learning feedback into one application.
+Whether you're preparing for an examination, revisiting a difficult chapter, or strengthening your understanding, RISE aims to make revision more engaging and organised.
 
-## ✨ Features
+## ✨ Key Features
 
-| Feature | Description |
-|---|---|
-| 🎯 Personalised Learning | Select your grade, subject and chapter. |
-| 🧠 AI Quiz Generation | Create focused practice quizzes. |
-| 📖 Textbook Image Input | Provide textbook-page images as learning references. |
-| 📝 Interactive Practice | Answer questions through an interactive quiz experience. |
-| 📊 Result Review | Review performance and identify areas for improvement. |
-| 📈 Learning Progress | Use feedback to guide future revision. |
+- 🧠 **AI-Powered Revision:** Supports focused learning and revision.
+- 📚 **Chapter-Based Learning:** Select grades, subjects, and chapters.
+- 📝 **Interactive Quizzes:** Practise through topic-focused questions.
+- ⚡ **Instant Feedback:** Review answers and understand your performance.
+- 📸 **Image-Based Reference:** Use textbook page images as learning references.
+- 📊 **Progress Guidance:** Use quiz results to identify areas that need more revision.
 
 ## 🔄 How RISE Works
 
-**01 — SELECT**
-
-Choose your grade, subject and chapter.
-
-**02 — GENERATE**
-
-Generate a focused set of revision questions.
-
-**03 — PRACTISE**
-
-Attempt questions and test your understanding.
-
-**04 — REVIEW**
-
-Check your results and understand where you can improve.
-
-**05 — IMPROVE**
-
-Use your results to plan your next revision session.
-
----
+1. **Choose:** Select your grade, subject, and chapter.
+2. **Prepare:** Provide the learning context for your revision.
+3. **Practise:** Work through an interactive quiz.
+4. **Review:** Check your answers and feedback.
+5. **Improve:** Use the results to guide your next revision session.
 
 ## 💻 Download RISE
 
-Ready to begin your learning journey?
+RISE is distributed through GitHub Releases.
+
+**Download the latest available release for your operating system:**
 
 <p align="center">
-  <a href="https://github.com/vaibav373/RISE/releases/latest">
-    <img src="https://img.shields.io/badge/DOWNLOAD%20RISE-GET%20THE%20LATEST%20VERSION-blue?style=for-the-badge" alt="Download RISE">
+  <a href="https://github.com/Vaibav373/RISE/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD%20RISE-LATEST%20RELEASE-blue?style=for-the-badge&logo=github" alt="Download Latest Release">
   </a>
 </p>
 
-RISE 1.0.0 currently provides packaged downloads for:
+Available builds and installation packages may vary between releases. Visit the Releases page to find the latest supported downloads.
 
-- 🪟 Windows
-- 🤖 Android
-- 🍎 macOS
-- 🐧 Linux
+## 🖥️ Screenshots
 
-Visit the Releases page, choose the installer matching your device and architecture, and follow the installation process.
+*Screenshots of the RISE application will be added here.*
 
-**[➡️ Download RISE 1.0.0](https://github.com/vaibav373/RISE/releases/latest)**
+## 🎯 Our Mission
 
----
+To make revision more accessible, engaging, and effective through technology.
 
-## 📸 Experience RISE
+RISE supports **UN Sustainable Development Goal 4 – Quality Education** by exploring ways to improve learning experiences through educational technology.
 
-Screenshots of the application will be showcased here.
+## ⭐ Rate RISE
 
-*Add actual screenshots of the RISE application in future updates.*
+Have you tried RISE? Share your experience and help improve the application!
 
----
+👉 https://rise-ratings.ai.studio/
 
-## 🌍 Our Mission
-
-RISE aims to make revision more accessible, structured and engaging.
-
-We believe every student deserves a clearer understanding of their learning progress and a better direction for improvement.
-
-RISE supports students, teachers and parents in building a more connected learning experience.
-
-## ⭐ Feedback & Reviews
-
-Your feedback helps RISE grow!
-
-Have you tried RISE? Share your experience, suggestions and ideas.
-
-**[⭐ Visit RISE Ratings & Reviews](https://rise-ratings.ai.studio/)**
-
----
-
-## 👨‍💻 Developed By
+## 👨‍💻 Developer
 
 **Vaibav**  
 Grade VII-B  
 M S Dhoni Global School
 
-### Project
-**RISE 1.0.0 — First Stable Release**
-
-Built with curiosity, creativity and a vision to improve learning through technology.
-
 ---
 
 <p align="center">
-  **LEARN. PRACTISE. IMPROVE. RISE. 🚀**
+  <strong>RISE – Learn Smarter. Revise Better. Rise Higher. 🚀</strong>
 </p>
