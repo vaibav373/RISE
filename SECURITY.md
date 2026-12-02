@@ -9,5 +9,5 @@ Do not download or install copies of this software from third-party websites, mo
 ## Reporting a Vulnerability
 If you discover a security bug or vulnerability in **RISE**:
 1. **Do not** open a public GitHub Issue with exploit details.
-2. Contact the author privately at **Vaibav373@protonmail.com** with a description of the issue and steps to reproduce it.
+2. Contact the author privately at **vaibav373@protonmail.com** with a description of the issue and steps to reproduce it.
 3. Allow reasonable time for a fix to be released before sharing any details publicly.
